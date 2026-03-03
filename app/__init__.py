@@ -1,0 +1,3 @@
+"""
+Academic Backend Application Package
+"""
